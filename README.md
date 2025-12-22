@@ -27,7 +27,6 @@ This library is a **fork created by [gyro-mc](https://github.com/gyro-mc)** beca
 
 ```bash
 npm install react-pdf-highlighter-extended-plus --save
-# Requires React >=19
 ```
 
 For detailed documentation and usage examples, refer to the original library docs: [react-pdf-highlighter-extended](https://github.com/DanielArnould/react-pdf-highlighter-extended)
